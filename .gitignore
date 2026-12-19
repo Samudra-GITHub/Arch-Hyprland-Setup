@@ -1,0 +1,72 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.gpg
+*.kdbx
+id_rsa*
+id_ed25519*
+id_ecdsa*
+.ssh/
+.gnupg/
+.netrc
+.git-credentials
+hosts.yml
+*token*
+*secret*
+*credential*
+
+# Shell and application history
+.zsh_history
+.bash_history
+.python_history
+.lesshst
+
+# Browser and application profiles
+google-chrome/
+chromium/
+.mozilla/
+discord/
+spotify/
+Steam/
+
+# Machine identifiers and dumps
+machine-id
+*.log
+*.journal
+hardware-probe*/
+
+# NetworkManager and Bluetooth (contain passwords and device addresses)
+*.nmconnection
+system-connections/
+
+# Installation media and large or third-party assets
+*.iso
+*.img
+*.sig
+*.mp4
+wallpapers/
+themes-qt5/
+qylock/
+
+# Backups and editor files
+*.bak
+*.backup
+*~
+*.swp
+.dms-backups/
+backups/
+
+# AI assistant local settings
+.claude/
+
+# AI tool data and downloaded application archives
+.gemini/
+.antigravity*/
+antigravity*/
+*.tar.gz
+*.tar.zst
