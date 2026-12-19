@@ -71,10 +71,15 @@ Guides: [Hyprland](docs/03-hyprland-dms/hyprland.md) · [DMS setup](docs/03-hypr
 
 ## Screenshots
 
-_Placeholders until the captures are added to [`assets/screenshots/`](assets/screenshots/)._
+![Desktop with the DMS top bar and dock](assets/screenshots/desktop.png)
 
-| View | File to add | Status |
-|---|---|---|
+| DMS launcher (`Super+Space`) | Tiled Kitty terminals |
+|---|---|
+| ![DMS launcher listing applications](assets/screenshots/launcher.png) | ![Two Kitty terminals tiled side by side](assets/screenshots/terminal.png) |
+
+_Captured with a plain gradient wallpaper made for these images, so the colors differ from the everyday desktop._
+
+---|---|---|
 | Desktop with bar and dock | `desktop.png` | 📷 Pending |
 | DMS launcher | `launcher.png` | 📷 Pending |
 | Control center | `control-center.png` | 📷 Pending |

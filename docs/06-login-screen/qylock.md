@@ -59,4 +59,4 @@ cat ~/.config/qylock/theme /etc/sddm.conf.d/theme.conf
 ## Rollback
 Restore a stock [SDDM theme](sddm.md#rollback). To remove the lock screen, restore your old binding, then delete `~/.local/share/quickshell-lockscreen`.
 
-📷 _Placeholder: login screen photo._
+For theme previews, see the [upstream gallery](https://github.com/Darkkal44/qylock).

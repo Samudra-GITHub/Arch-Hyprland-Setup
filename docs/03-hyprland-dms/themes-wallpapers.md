@@ -35,7 +35,7 @@ grep active_border ~/.config/hypr/dms/colors.lua
 Select the previous wallpaper again. The palette is regenerated from it.
 
 ## Screenshots
-📷 _Placeholder: desktop, launcher and control center images will go in `assets/screenshots/`._
+See the [screenshots in the README](../../README.md#screenshots).
 
 ## Install
 ```bash
