@@ -19,6 +19,8 @@
 | Terminal | `kitty ghostty zsh fzf jq nano vim htop wget` |
 | Development | `git github-cli gcc make cmake ninja cli11 vulkan-headers` |
 | Power and disk | `tuned tuned-ppd smartmontools timeshift` |
+| NVIDIA | `nvidia-open nvidia-prime` ([guide](nvidia.md), not installed by the script) |
+| Graphics tools | `mesa-utils` |
 | Apps | `discord spotify-launcher steam` |
 | Media codecs | `gst-plugins-base gst-plugins-good gst-plugins-bad gst-plugins-ugly` |
 | Graphics and video | `intel-media-driver vulkan-intel vulkan-nouveau vulkan-radeon libva-intel-driver libvpl vpl-gpu-rt xf86-video-amdgpu xf86-video-ati xf86-video-nouveau` |

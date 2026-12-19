@@ -32,6 +32,7 @@ This pattern resembles the `archinstall` guided installer with its Hyprland prof
 - Kernel: a **unified kernel image** (kernel, initramfs and command line in one EFI file) at `/efi/EFI/Linux/arch-linux.efi`, as set in `/etc/mkinitcpio.d/linux.preset`.
 - Kernel options (`/etc/kernel/cmdline`): `root=PARTUUID=<your-uuid> rw rootfstype=ext4`
 - Firmware entries: `Linux Boot Manager` (first) and `Windows Boot Manager`.
+- A second image, `arch-linux-previous.efi`, is a manual copy kept for [recovery](../02-system-configuration/nvidia.md#recovery-with-the-previous-boot-image).
 
 ## How to reproduce
 > 📘 **General — unverified historical information.**

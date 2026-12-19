@@ -42,4 +42,4 @@ pacman -Q steam spotify-launcher
 ```bash
 sudo pacman -Rns steam spotify-launcher
 ```
-Game files under your home folder are not removed. A removal simulation shows that this also removes `lib32-nvidia-utils`, but **not** `nvidia-utils`, so the [`nouveau` blacklist](../02-system-configuration/nvidia.md#reboot-warning) stays.
+Game files under your home folder are not removed. A removal simulation shows that this also removes `lib32-nvidia-utils`, but **not** `nvidia-utils`, so the [`nouveau` blacklist](../02-system-configuration/nvidia.md#remove-the-nouveau-override) stays.

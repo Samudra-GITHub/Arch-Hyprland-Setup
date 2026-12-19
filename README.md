@@ -23,8 +23,8 @@
 
 <br>
 
-> [!WARNING]
-> **NVIDIA users, read this first.** On this machine, installing Steam pulled in `nvidia-utils`, which blacklists the `nouveau` driver in use. The RTX 4050 is expected to have no driver after a reboot (not yet observed). See [NVIDIA: reboot warning](docs/02-system-configuration/nvidia.md#reboot-warning).
+> [!IMPORTANT]
+> **NVIDIA users, read this first.** On this machine `nouveau` crashed, and it was replaced with `nvidia-open`. Installing Steam alone adds a `nouveau` blacklist without a kernel driver. Make a fallback boot image before changing drivers: see [NVIDIA recovery and hybrid graphics](docs/02-system-configuration/nvidia.md).
 
 ---
 
@@ -129,7 +129,7 @@ flowchart LR
 |---|---|
 | **Laptop** | Lenovo LOQ 15IRX9 (`83DV`) |
 | **CPU** | Intel Core i5-13450HX (16 threads) |
-| **Graphics** | Intel UHD + NVIDIA GeForce RTX 4050 Mobile (hybrid) |
+| **Graphics** | Intel UHD + NVIDIA GeForce RTX 4050 Mobile (hybrid), `nvidia-open` 620.85.02 |
 | **Memory** | 23 GiB usable |
 | **Display** | 1920×1080 at 144 Hz |
 | **Linux disk** | WD Blue SN580 500 GB NVMe |
@@ -175,6 +175,8 @@ cd Arch-Hyprland-Setup
 ```
 
 Add `--hardware` for the Intel-specific packages. See how to [install yay](docs/02-system-configuration/essential-packages.md#installing-yay) and [enable `multilib` for Steam](docs/05-applications/entertainment.md#steam).
+
+The script does **not** install the NVIDIA driver. Follow the [NVIDIA guide](docs/02-system-configuration/nvidia.md) for that, and [power management](docs/02-system-configuration/power-management.md) for battery settings.
 
 ### Step 4: Apply the configuration
 
@@ -245,6 +247,7 @@ systemctl --user add-wants hyprland-session.target dms.service
       <b>System</b><br><br>
       <a href="docs/02-system-configuration/initial-setup.md">Initial setup</a><br>
       <a href="docs/02-system-configuration/nvidia.md">NVIDIA and hybrid graphics</a><br>
+      <a href="docs/02-system-configuration/power-management.md">Power and battery</a><br>
       <a href="docs/02-system-configuration/essential-packages.md">Essential packages</a>
     </td>
     <td width="33%" valign="top">
@@ -286,6 +289,7 @@ Every guide says where its information comes from.
 | Label | Meaning |
 |---|---|
 | 🟢 **Verified** | Read from the running machine (snapshot: 2026-12-19) |
+| 🗒️ **Reported** | Seen by the owner while troubleshooting; not re-checked |
 | 🕘 **Recovered** | Reconstructed from package logs, shell history or file times |
 | 📘 **General** | General guidance, not a record of what was done here |
 | 🧪 **Untested** | Suggested, never run on this machine |
@@ -312,7 +316,9 @@ Arch-Hyprland-Setup/
 
 | Symptom | Start here |
 |---|---|
-| No NVIDIA driver after reboot | [Reboot warning](docs/02-system-configuration/nvidia.md#reboot-warning) |
+| `nouveau` crashes or GSP errors | [NVIDIA recovery](docs/02-system-configuration/nvidia.md#the-original-problem) |
+| No graphical desktop after a driver change | [Boot recovery](docs/07-troubleshooting/common-issues.md#graphical-failure-after-a-driver-change) |
+| Wrong GPU, no GPU sleep, battery drain | [Quick reference](docs/07-troubleshooting/common-issues.md#quick-reference-graphics-boot-and-battery) |
 | Steam will not install | [Enable multilib](docs/07-troubleshooting/common-issues.md#steam-would-not-install) |
 | 32-bit games fail | [Vulkan driver](docs/07-troubleshooting/common-issues.md#steam-has-no-matching-32-bit-vulkan-driver) |
 | A menu flashes and closes | [Duplicate shortcuts](docs/07-troubleshooting/common-issues.md#shortcuts-registered-twice) |

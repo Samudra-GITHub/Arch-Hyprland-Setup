@@ -14,7 +14,7 @@
 | Kernel | `7.3.9-arch1-1` |
 | Locale / keymap | `en_US.UTF-8` / `us` |
 | Hardware clock | UTC |
-| System services | `NetworkManager`, `bluetooth`, `sddm`, `tuned`, `systemd-timesyncd`, `fstrim.timer` |
+| System services | `NetworkManager`, `bluetooth`, `sddm`, `tuned`, `systemd-timesyncd`, `fstrim.timer`, [`lenovo-conservation`](power-management.md#lenovo-conservation-mode) |
 | User services | `dms`, `pipewire`, `pipewire-pulse`, `wireplumber` |
 | Login shell | `/usr/bin/zsh` |
 

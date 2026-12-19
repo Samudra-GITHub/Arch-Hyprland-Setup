@@ -8,7 +8,7 @@
 **Why here:** keyboard-driven tiling, animations, and support from DMS.
 
 ## Current state
-🟢 **Verified:** version `0.57.2`, configured in **Lua**, launched with `start-hyprland`. Display `eDP-1` at 1920×1080, 144 Hz, scale 1.
+🟢 **Verified:** version `0.57.2`, configured in **Lua**, launched with `start-hyprland`. Built-in display at 1920×1080, 144 Hz, scale 1, named `eDP-2` since the [NVIDIA driver change](../02-system-configuration/nvidia.md#the-panel-changed-name) (before: `eDP-1`).
 
 Many online guides use the older `hyprland.conf` syntax. It does not apply to these files.
 
@@ -50,7 +50,7 @@ hyprctl configerrors    # empty means no errors
 | Problem | Fix |
 |---|---|
 | Red error banner | Run `hyprctl configerrors`. |
-| Wrong resolution on other hardware | Adjust or remove the `eDP-1` line in `dms/outputs.lua`. |
+| Wrong resolution on other hardware | Adjust or remove the `eDP-1` and `eDP-2` lines in `dms/outputs.lua`. |
 
 ## Rollback
 Copy before editing, and restore the copy if needed:
