@@ -64,29 +64,35 @@ This repository records a real, working setup: **vanilla Arch Linux** dual-booti
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3 align="center">🎨<br>Matching colors</h3>
+      <p align="center"><img src="assets/icons/colors.svg" alt="" width="44"></p>
+      <h3 align="center">Matching colors</h3>
       <p align="center">matugen derives the border and shell palette from the wallpaper.</p>
     </td>
     <td width="33%" valign="top">
-      <h3 align="center">📊<br>Informative bar</h3>
+      <p align="center"><img src="assets/icons/bar.svg" alt="" width="44"></p>
+      <h3 align="center">Informative bar</h3>
       <p align="center">Workspaces, window title, media, clock, weather, CPU, memory, tray and battery.</p>
     </td>
     <td width="33%" valign="top">
-      <h3 align="center">🚀<br>Smart dock</h3>
+      <p align="center"><img src="assets/icons/dock.svg" alt="" width="44"></p>
+      <h3 align="center">Smart dock</h3>
       <p align="center">Compact, hides itself when needed, with a launcher and running apps.</p>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <h3 align="center">🔍<br>One launcher</h3>
+      <p align="center"><img src="assets/icons/launcher.svg" alt="" width="44"></p>
+      <h3 align="center">One launcher</h3>
       <p align="center">Apps and files on <kbd>Super</kbd> + <kbd>Space</kbd>, clipboard history on <kbd>Super</kbd> + <kbd>V</kbd>.</p>
     </td>
     <td width="33%" valign="top">
-      <h3 align="center">🪟<br>Airy tiling</h3>
+      <p align="center"><img src="assets/icons/tiling.svg" alt="" width="44"></p>
+      <h3 align="center">Airy tiling</h3>
       <p align="center">4 px gaps, 16 px rounded corners, blur and Bézier animations.</p>
     </td>
     <td width="33%" valign="top">
-      <h3 align="center">💻<br>Comfortable shell</h3>
+      <p align="center"><img src="assets/icons/shell.svg" alt="" width="44"></p>
+      <h3 align="center">Comfortable shell</h3>
       <p align="center">Translucent Kitty with Zsh, Oh My Zsh and Powerlevel10k.</p>
     </td>
   </tr>
@@ -119,16 +125,16 @@ flowchart LR
 
 <div align="center">
 
-| | Component | Details |
-|:---:|---|---|
-| 💻 | **Laptop** | Lenovo LOQ 15IRX9 (`83DV`) |
-| 🧠 | **CPU** | Intel Core i5-13450HX (16 threads) |
-| 🎮 | **Graphics** | Intel UHD + NVIDIA GeForce RTX 4050 Mobile (hybrid) |
-| 🧮 | **Memory** | 23 GiB usable |
-| 🖥️ | **Display** | 1920×1080 at 144 Hz |
-| 🐧 | **Linux disk** | WD Blue SN580 500 GB NVMe |
-| 🪟 | **Windows disk** | SK Hynix 512 GB NVMe |
-| ⚙️ | **Boot** | UEFI, systemd-boot with unified kernel image |
+| Component | Details |
+|---|---|
+| **Laptop** | Lenovo LOQ 15IRX9 (`83DV`) |
+| **CPU** | Intel Core i5-13450HX (16 threads) |
+| **Graphics** | Intel UHD + NVIDIA GeForce RTX 4050 Mobile (hybrid) |
+| **Memory** | 23 GiB usable |
+| **Display** | 1920×1080 at 144 Hz |
+| **Linux disk** | WD Blue SN580 500 GB NVMe |
+| **Windows disk** | SK Hynix 512 GB NVMe |
+| **Boot** | UEFI, systemd-boot with unified kernel image |
 
 </div>
 
@@ -213,13 +219,13 @@ systemctl --user add-wants hyprland-session.target dms.service
 
 | Category | Applications | Guide |
 |---|---|---|
-| 🖥️ Terminals | Kitty, Ghostty | [Kitty](docs/04-terminal/kitty.md) |
-| 🌐 Browser and chat | Google Chrome, Discord | [Communication](docs/05-applications/communication.md) |
-| 🛠️ Development | Git, GitHub CLI, GitHub Desktop, Antigravity, Claude Code, GCC, CMake, Ninja | [Development](docs/05-applications/development.md) |
-| 🎵 Music and games | Spotify, Steam | [Entertainment](docs/05-applications/entertainment.md) |
-| 📁 Files and images | Dolphin, Gwenview | [Packages](docs/02-system-configuration/essential-packages.md) |
-| 🔎 Launchers | DMS Spotlight, Wofi (<kbd>Super</kbd> + <kbd>D</kbd>) | [Keybindings](docs/03-hyprland-dms/keybindings.md) |
-| 💾 Backup | Timeshift | [Initial setup](docs/02-system-configuration/initial-setup.md) |
+| Terminals | Kitty, Ghostty | [Kitty](docs/04-terminal/kitty.md) |
+| Browser and chat | Google Chrome, Discord | [Communication](docs/05-applications/communication.md) |
+| Development | Git, GitHub CLI, GitHub Desktop, Antigravity, Claude Code, GCC, CMake, Ninja | [Development](docs/05-applications/development.md) |
+| Music and games | Spotify, Steam | [Entertainment](docs/05-applications/entertainment.md) |
+| Files and images | Dolphin, Gwenview | [Packages](docs/02-system-configuration/essential-packages.md) |
+| Launchers | DMS Spotlight, Wofi (<kbd>Super</kbd> + <kbd>D</kbd>) | [Keybindings](docs/03-hyprland-dms/keybindings.md) |
+| Backup | Timeshift | [Initial setup](docs/02-system-configuration/initial-setup.md) |
 
 ---
 
@@ -228,7 +234,7 @@ systemctl --user add-wants hyprland-session.target dms.service
 <table>
   <tr>
     <td width="33%" valign="top">
-      <b>📀 Installation</b><br><br>
+      <b>Installation</b><br><br>
       <a href="docs/01-installation/iso-download.md">ISO download</a><br>
       <a href="docs/01-installation/usb-flashing.md">USB flashing</a><br>
       <a href="docs/01-installation/bios-configuration.md">BIOS</a><br>
@@ -236,13 +242,13 @@ systemctl --user add-wants hyprland-session.target dms.service
       <a href="docs/01-installation/installation.md">Installing Arch</a>
     </td>
     <td width="33%" valign="top">
-      <b>🔧 System</b><br><br>
+      <b>System</b><br><br>
       <a href="docs/02-system-configuration/initial-setup.md">Initial setup</a><br>
       <a href="docs/02-system-configuration/nvidia.md">NVIDIA and hybrid graphics</a><br>
       <a href="docs/02-system-configuration/essential-packages.md">Essential packages</a>
     </td>
     <td width="33%" valign="top">
-      <b>🪟 Hyprland and DMS</b><br><br>
+      <b>Hyprland and DMS</b><br><br>
       <a href="docs/03-hyprland-dms/hyprland.md">Hyprland</a><br>
       <a href="docs/03-hyprland-dms/dms-installation.md">DMS setup</a><br>
       <a href="docs/03-hyprland-dms/keybindings.md">Keybindings</a><br>
@@ -252,19 +258,19 @@ systemctl --user add-wants hyprland-session.target dms.service
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <b>⌨️ Terminal</b><br><br>
+      <b>Terminal</b><br><br>
       <a href="docs/04-terminal/kitty.md">Kitty</a><br>
       <a href="docs/04-terminal/zsh.md">Zsh</a><br>
       <a href="docs/04-terminal/powerlevel10k.md">Powerlevel10k</a>
     </td>
     <td width="33%" valign="top">
-      <b>📦 Applications</b><br><br>
+      <b>Applications</b><br><br>
       <a href="docs/05-applications/development.md">Development</a><br>
       <a href="docs/05-applications/communication.md">Communication</a><br>
       <a href="docs/05-applications/entertainment.md">Entertainment</a>
     </td>
     <td width="33%" valign="top">
-      <b>🔐 Login and help</b><br><br>
+      <b>Login and help</b><br><br>
       <a href="docs/06-login-screen/sddm.md">SDDM</a><br>
       <a href="docs/06-login-screen/qylock.md">Qylock themes</a><br>
       <a href="docs/07-troubleshooting/common-issues.md">Troubleshooting</a><br>
